@@ -1,19 +1,17 @@
-using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
-using System.Linq;
-using System.Threading.Tasks;
 
 namespace ApiFut.DTOS
 {
-public class TimeCreateDto
-{
-    [Required]
-    public string Nome { get; set; }
-     public string Pais { get; set; }
-     public List<int> LigaIds { get; set; } = new List<int>();
-public int? LigaId { get; set; }
+    public class TimeCreateDto
+    {
+        [Required]
+        public string Nome { get; set; } = string.Empty;
 
-}
+        [Required]
+        public string Pais { get; set; } = string.Empty;
 
+        // Lista de IDs de ligas (muitos-para-muitos)
+        public List<int> LigaIds { get; set; } = new List<int>();
+    }
 }

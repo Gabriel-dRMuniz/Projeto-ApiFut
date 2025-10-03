@@ -1,10 +1,9 @@
+using ApiFut.Context;
+using ApiFut.DTOS;
+using ApiFut.Models;
+using AutoMapper;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using ApiFut.Context;
-using ApiFut.Models;
-using ApiFut.DTOS;
-using AutoMapper;
-using System.Linq;
 
 namespace ApiFut.Controllers
 {
@@ -21,6 +20,7 @@ namespace ApiFut.Controllers
             _mapper = mapper;
         }
 
+        // GET: api/liga
         [HttpGet]
         public IActionResult ObterTodas()
         {
@@ -29,6 +29,7 @@ namespace ApiFut.Controllers
             return Ok(ligasDto);
         }
 
+        // GET: api/liga/com-times
         [HttpGet("com-times")]
         public IActionResult ObterLigasComTimes()
         {
@@ -53,6 +54,7 @@ namespace ApiFut.Controllers
             return Ok(ligasComTimesDto);
         }
 
+        // GET: api/liga/5
         [HttpGet("{id}")]
         public IActionResult ObterPorId(int id)
         {
@@ -64,15 +66,12 @@ namespace ApiFut.Controllers
             return Ok(ligaDto);
         }
 
+        // POST: api/liga
         [HttpPost]
         public IActionResult Create([FromBody] LigaCreateDto dto)
         {
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);
-
-            var nomeNormalizado = dto.Nome.Trim().ToLower();
-            if (_context.Ligas.Any(l => l.Nome.Trim().ToLower() == nomeNormalizado))
-                return Conflict("Já existe uma liga com esse nome.");
 
             var novaLiga = _mapper.Map<Liga>(dto);
             _context.Ligas.Add(novaLiga);
@@ -81,6 +80,7 @@ namespace ApiFut.Controllers
             return CreatedAtAction(nameof(ObterPorId), new { id = novaLiga.Id }, novaLiga);
         }
 
+        // PUT: api/liga/5
         [HttpPut("{id}")]
         public IActionResult Atualizar(int id, [FromBody] LigaCreateDto dto)
         {
@@ -94,6 +94,7 @@ namespace ApiFut.Controllers
             return NoContent();
         }
 
+        // DELETE: api/liga/5
         [HttpDelete("{id}")]
         public IActionResult Deletar(int id)
         {

@@ -1,18 +1,18 @@
-using ApiFut.DTOS;
-using ApiFut.Models;
 using AutoMapper;
+using ApiFut.Models;
+using ApiFut.DTOS;
 
 namespace ApiFut.Profiles
 {
     public class MappingProfile : Profile
-{
-    public MappingProfile()
     {
-        CreateMap<Liga, LigaReadDto>();
-        CreateMap<LigaCreateDto, Liga>();
-        CreateMap<TimeCreateDto, Time>();
-        CreateMap<Time, TimeReadDto>();
-    }
-}
+        public MappingProfile()
+        {
+            CreateMap<Time, TimeReadDto>();
+            CreateMap<TimeCreateDto, Time>();
 
+            CreateMap<Liga, LigaReadDto>();
+            CreateMap<LigaCreateDto, Liga>();
+        }
+    }
 }

@@ -29,7 +29,10 @@ const ligasComTimesContainer = document.getElementById("ligasComTimesContainer")
 // Helper
 async function fetchJson(url, options) {
   const res = await fetch(url, options);
-  if (!res.ok) { const text = await res.text(); throw new Error(text || "Erro de requisição"); }
+  if (!res.ok) {
+    const text = await res.text();
+    throw new Error(text || "Erro de requisição");
+  }
   try { return await res.json(); } catch { return null; }
 }
 
@@ -78,7 +81,7 @@ ligaForm.addEventListener("submit", async e=>{
   const id = ligaIdInput.value;
   const nome = nomeLigaInput.value.trim();
   const pais = paisLigaInput.value.trim();
-  if(!nome||!pais)return mostrarMensagem("Informe nome e país da liga","error",mensagemLigaP);
+  if(!nome||!pais) return mostrarMensagem("Informe nome e país da liga","error",mensagemLigaP);
 
   try{
     const method = id?"PUT":"POST";
@@ -125,7 +128,6 @@ async function carregarTimePorId(id){
   timeIdInput.value=time.id;
   nomeTimeInput.value=time.nome;
   paisTimeInput.value=time.pais;
-  // seleciona múltiplas ligas
   Array.from(ligaSelect.options).forEach(opt=>{opt.selected = time.ligas.some(l=>l.id==opt.value)});
   mostrarMensagem(`Editando Time: ${time.nome}`,"success",mensagemTimeP);
 }

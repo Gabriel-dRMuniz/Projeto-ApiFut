@@ -4,7 +4,6 @@ using ApiFut.Models;
 using AutoMapper;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using System.Linq;
 
 namespace ApiFut.Controllers
 {
@@ -21,6 +20,7 @@ namespace ApiFut.Controllers
             _mapper = mapper;
         }
 
+        // GET: api/time
         [HttpGet]
         public IActionResult ObterTodos()
         {
@@ -36,7 +36,7 @@ namespace ApiFut.Controllers
                 Pais = t.Pais,
                 Ligas = t.TimeLigas.Select(tl => new LigaSimplesDto
                 {
-                    Id = tl.LigaId,
+                    Id = tl.Liga.Id,
                     Nome = tl.Liga.Nome
                 }).ToList()
             });
@@ -44,6 +44,7 @@ namespace ApiFut.Controllers
             return Ok(timesDto);
         }
 
+        // GET: api/time/5
         [HttpGet("{id}")]
         public IActionResult ObterPorId(int id)
         {
@@ -62,7 +63,7 @@ namespace ApiFut.Controllers
                 Pais = time.Pais,
                 Ligas = time.TimeLigas.Select(tl => new LigaSimplesDto
                 {
-                    Id = tl.LigaId,
+                    Id = tl.Liga.Id,
                     Nome = tl.Liga.Nome
                 }).ToList()
             };
@@ -70,6 +71,7 @@ namespace ApiFut.Controllers
             return Ok(timeDto);
         }
 
+        // POST: api/time
         [HttpPost]
         public IActionResult Create([FromBody] TimeCreateDto dto)
         {
@@ -80,12 +82,16 @@ namespace ApiFut.Controllers
             _context.Times.Add(novoTime);
             _context.SaveChanges();
 
-            // --- Associar liga ---
+            // Associa ligas
             if (dto.LigaIds != null && dto.LigaIds.Any())
             {
                 foreach (var ligaId in dto.LigaIds)
                 {
-                    _context.TimeLigas.Add(new TimeLiga { TimeId = novoTime.Id, LigaId = ligaId });
+                    _context.TimeLigas.Add(new TimeLiga
+                    {
+                        TimeId = novoTime.Id,
+                        LigaId = ligaId
+                    });
                 }
                 _context.SaveChanges();
             }
@@ -93,6 +99,7 @@ namespace ApiFut.Controllers
             return CreatedAtAction(nameof(ObterPorId), new { id = novoTime.Id }, novoTime);
         }
 
+        // PUT: api/time/5
         [HttpPut("{id}")]
         public IActionResult Atualizar(int id, [FromBody] TimeCreateDto dto)
         {
@@ -106,16 +113,20 @@ namespace ApiFut.Controllers
             time.Nome = dto.Nome;
             time.Pais = dto.Pais;
 
-            if (dto.LigaIds != null)
-            {
-                // Remove associações antigas
-                var antigas = time.TimeLigas.ToList();
-                _context.TimeLigas.RemoveRange(antigas);
+            // Remove associações antigas
+            var antigas = time.TimeLigas.ToList();
+            _context.TimeLigas.RemoveRange(antigas);
 
-                // Adiciona novas
+            // Adiciona novas associações
+            if (dto.LigaIds != null && dto.LigaIds.Any())
+            {
                 foreach (var ligaId in dto.LigaIds)
                 {
-                    _context.TimeLigas.Add(new TimeLiga { TimeId = id, LigaId = ligaId });
+                    _context.TimeLigas.Add(new TimeLiga
+                    {
+                        TimeId = id,
+                        LigaId = ligaId
+                    });
                 }
             }
 
@@ -123,6 +134,7 @@ namespace ApiFut.Controllers
             return NoContent();
         }
 
+        // DELETE: api/time/5
         [HttpDelete("{id}")]
         public IActionResult Deletar(int id)
         {
