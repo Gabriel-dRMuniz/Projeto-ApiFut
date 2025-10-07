@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\429434624\\Documents\\ApiFut\\ApiFut\\ApiFut.csproj": {}
+    "C:\\Users\\429434624\\Documents\\Projetos-Api\\ApiFut\\ApiFut.csproj": {}
   },
   "projects": {
-    "C:\\Users\\429434624\\Documents\\ApiFut\\ApiFut\\ApiFut.csproj": {
+    "C:\\Users\\429434624\\Documents\\Projetos-Api\\ApiFut\\ApiFut.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\429434624\\Documents\\ApiFut\\ApiFut\\ApiFut.csproj",
+        "projectUniqueName": "C:\\Users\\429434624\\Documents\\Projetos-Api\\ApiFut\\ApiFut.csproj",
         "projectName": "ApiFut",
-        "projectPath": "C:\\Users\\429434624\\Documents\\ApiFut\\ApiFut\\ApiFut.csproj",
+        "projectPath": "C:\\Users\\429434624\\Documents\\Projetos-Api\\ApiFut\\ApiFut.csproj",
         "packagesPath": "C:\\Users\\429434624\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\429434624\\Documents\\ApiFut\\ApiFut\\obj\\",
+        "outputPath": "C:\\Users\\429434624\\Documents\\Projetos-Api\\ApiFut\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\429434624\\AppData\\Roaming\\NuGet\\NuGet.Config"

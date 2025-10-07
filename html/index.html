@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <title>Fut360</title>
-  <link rel="icon" href="/Imagens/Logo.jpg">
+  <link rel="icon" href="/Imagens/Anotação 2025-10-07 152609.png">
   <link rel="stylesheet" href="/css/style.css" />
 </head>
 <body>
@@ -13,7 +13,6 @@
 
   <main class="container">
     <p id="mensagem" class="mensagem" aria-live="polite"></p>
-
     <!-- Ligas -->
     <section class="section-card">
       <div class="section-header">
@@ -27,7 +26,6 @@
         <input type="hidden" id="ligaId" />
         <label for="nomeLiga">Nome da Liga:</label>
         <input type="text" id="nomeLiga" required />
-
         <label for="paisLiga">País/Continente:</label>
         <input list="paises" id="paisLiga" required />
         <datalist id="paises">
@@ -41,10 +39,8 @@
           <option value="Liga dos Campeões"></option>
           <option value="Libertadores"></option>
         </datalist>
-
         <button type="submit">Salvar Liga</button>
       </form>
-
       <p id="mensagemLiga" class="mensagem"></p>
     </section>
 
@@ -59,10 +55,8 @@
       <h3>Criar/Atualizar Time</h3>
       <form id="timeForm" class="form-box">
         <input type="hidden" id="timeId" />
-
         <label for="nomeTime">Nome do Time:</label>
         <input type="text" id="nomeTime" required />
-
         <label for="paisTime">País do Time:</label>
         <input list="paisesTimes" id="paisTime" required />
         <datalist id="paisesTimes">
@@ -76,13 +70,10 @@
           <option value="Argentina"></option>
           <option value="Uruguai"></option>
         </datalist>
-
         <label for="ligaSelect">Ligas:</label>
         <select id="ligaSelect" multiple></select>
-
         <button type="submit">Salvar Time</button>
       </form>
-
       <p id="mensagemTime" class="mensagem"></p>
     </section>
 

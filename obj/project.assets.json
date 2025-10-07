@@ -4525,11 +4525,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\429434624\\Documents\\ApiFut\\ApiFut\\ApiFut.csproj",
+      "projectUniqueName": "C:\\Users\\429434624\\Documents\\Projetos-Api\\ApiFut\\ApiFut.csproj",
       "projectName": "ApiFut",
-      "projectPath": "C:\\Users\\429434624\\Documents\\ApiFut\\ApiFut\\ApiFut.csproj",
+      "projectPath": "C:\\Users\\429434624\\Documents\\Projetos-Api\\ApiFut\\ApiFut.csproj",
       "packagesPath": "C:\\Users\\429434624\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\429434624\\Documents\\ApiFut\\ApiFut\\obj\\",
+      "outputPath": "C:\\Users\\429434624\\Documents\\Projetos-Api\\ApiFut\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\429434624\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -4616,7 +4616,7 @@
       "code": "NU1603",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "ApiFut depends on Microsoft.AspNetCore.OpenApi (>= 8.0.9) but Microsoft.AspNetCore.OpenApi 8.0.9 was not found. An approximate best match of Microsoft.AspNetCore.OpenApi 8.0.10 was resolved.",
+      "message": "ApiFut depende de Microsoft.AspNetCore.OpenApi (>= 8.0.9), mas Microsoft.AspNetCore.OpenApi 8.0.9 não foi encontrado. A melhor correspondência aproximada de Microsoft.AspNetCore.OpenApi 8.0.10 foi resolvida.",
       "libraryId": "Microsoft.AspNetCore.OpenApi",
       "targetGraphs": [
         "net8.0"
@@ -4626,7 +4626,7 @@
       "code": "NU1603",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "ApiFut depends on Microsoft.EntityFrameworkCore.Design (>= 8.0.9) but Microsoft.EntityFrameworkCore.Design 8.0.9 was not found. An approximate best match of Microsoft.EntityFrameworkCore.Design 8.0.10 was resolved.",
+      "message": "ApiFut depende de Microsoft.EntityFrameworkCore.Design (>= 8.0.9), mas Microsoft.EntityFrameworkCore.Design 8.0.9 não foi encontrado. A melhor correspondência aproximada de Microsoft.EntityFrameworkCore.Design 8.0.10 foi resolvida.",
       "libraryId": "Microsoft.EntityFrameworkCore.Design",
       "targetGraphs": [
         "net8.0"
@@ -4636,7 +4636,7 @@
       "code": "NU1603",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "ApiFut depends on Microsoft.EntityFrameworkCore.SqlServer (>= 8.0.9) but Microsoft.EntityFrameworkCore.SqlServer 8.0.9 was not found. An approximate best match of Microsoft.EntityFrameworkCore.SqlServer 8.0.10 was resolved.",
+      "message": "ApiFut depende de Microsoft.EntityFrameworkCore.SqlServer (>= 8.0.9), mas Microsoft.EntityFrameworkCore.SqlServer 8.0.9 não foi encontrado. A melhor correspondência aproximada de Microsoft.EntityFrameworkCore.SqlServer 8.0.10 foi resolvida.",
       "libraryId": "Microsoft.EntityFrameworkCore.SqlServer",
       "targetGraphs": [
         "net8.0"
