@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FUT360</title>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="icon" href="/Imagens/Anotação 2025-10-07 152609.png">
+</head>
+<body>
+<header class="app-header">
+  <h1>FUT360</h1>
+</header>
+
+<main class="container">
+  <!-- Ligas -->
+  <section class="section-card">
+    <div class="section-header">
+      <h2>Ligas</h2>
+      <button id="btnListarLigas">Listar Todas Ligas</button>
+    </div>
+    <div id="listaLigas" class="list-card"></div>
+
+    <h3>Criar/Atualizar Liga</h3>
+    <form id="ligaForm" class="form-box">
+      <input type="hidden" id="ligaId" />
+      <label for="nomeLiga">Nome da Liga:</label>
+      <input type="text" id="nomeLiga" required />
+      <label for="paisLiga">País/Continente:</label>
+      <input list="paises" id="paisLiga" required />
+      <datalist id="paises">
+        <option value="Brasil"></option>
+        <option value="Inglaterra"></option>
+        <option value="Espanha"></option>
+        <option value="Itália"></option>
+        <option value="Europa"></option>
+        <option value="América do Sul"></option>
+        <option value="Mundial"></option>
+        <option value="Liga dos Campeões"></option>
+        <option value="Libertadores"></option>
+      </datalist>
+      <button type="submit">Salvar Liga</button>
+    </form>
+    <p id="mensagemLiga" class="mensagem"></p>
+  </section>
+
+  <!-- Times -->
+  <section class="section-card">
+    <div class="section-header">
+      <h2>Times</h2>
+      <button id="btnListarTimes">Listar Todos Times</button>
+    </div>
+    <div id="listaTimes" class="list-card"></div>
+
+    <h3>Criar/Atualizar Time</h3>
+    <form id="timeForm" class="form-box">
+      <input type="hidden" id="timeId" />
+      <label for="nomeTime">Nome do Time:</label>
+      <input type="text" id="nomeTime" required />
+      <label for="paisTime">País do Time:</label>
+      <input list="paisesTimes" id="paisTime" required />
+      <datalist id="paisesTimes">
+        <option value="Brasil"></option>
+        <option value="Inglaterra"></option>
+        <option value="Espanha"></option>
+        <option value="Itália"></option>
+        <option value="Alemanha"></option>
+        <option value="Portugal"></option>
+        <option value="França"></option>
+        <option value="Argentina"></option>
+        <option value="Uruguai"></option>
+      </datalist>
+      <label for="ligaSelect">Ligas:</label>
+      <select id="ligaSelect" multiple></select>
+      <button type="submit">Salvar Time</button>
+    </form>
+    <p id="mensagemTime" class="mensagem"></p>
+  </section>
+</main>
+
+<script src="/js/script.js"></script>
+</body>
+</html>

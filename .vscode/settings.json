@@ -1,3 +1,6 @@
 {
-    "liveServer.settings.port": 5501
+    "liveServer.settings.port": 5501,
+    "appService.preDeployTask": "publish-release",
+    "appService.deploySubpath": "bin\\Release\\net8.0\\publish",
+    "appService.defaultWebAppToDeploy": "/subscriptions/7e476688-963b-4233-9db5-caf2ebd21a4b/resourceGroups/cadastroligas-e-clubes_group/providers/Microsoft.Web/sites/cadastro-de-ligas-e-clubes"
 }

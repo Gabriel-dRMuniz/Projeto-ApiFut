@@ -4513,26 +4513,26 @@
     "net8.0": [
       "AutoMapper >= 12.0.1",
       "AutoMapper.Extensions.Microsoft.DependencyInjection >= 12.0.1",
-      "Microsoft.AspNetCore.OpenApi >= 8.0.9",
-      "Microsoft.EntityFrameworkCore.Design >= 8.0.9",
-      "Microsoft.EntityFrameworkCore.SqlServer >= 8.0.9",
+      "Microsoft.AspNetCore.OpenApi >= 8.0.10",
+      "Microsoft.EntityFrameworkCore.Design >= 8.0.10",
+      "Microsoft.EntityFrameworkCore.SqlServer >= 8.0.10",
       "Swashbuckle.AspNetCore >= 6.5.0"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\429434624\\.nuget\\packages\\": {}
+    "C:\\Users\\gabri\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\429434624\\Documents\\Projetos-Api\\ApiFut\\ApiFut.csproj",
+      "projectUniqueName": "C:\\Users\\gabri\\Documents\\Projeto-ApiFut\\ApiFut.csproj",
       "projectName": "ApiFut",
-      "projectPath": "C:\\Users\\429434624\\Documents\\Projetos-Api\\ApiFut\\ApiFut.csproj",
-      "packagesPath": "C:\\Users\\429434624\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\429434624\\Documents\\Projetos-Api\\ApiFut\\obj\\",
+      "projectPath": "C:\\Users\\gabri\\Documents\\Projeto-ApiFut\\ApiFut.csproj",
+      "packagesPath": "C:\\Users\\gabri\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\gabri\\Documents\\Projeto-ApiFut\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\429434624\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\gabri\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -4555,7 +4555,8 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net8.0": {
@@ -4571,17 +4572,17 @@
           },
           "Microsoft.AspNetCore.OpenApi": {
             "target": "Package",
-            "version": "[8.0.9, )"
+            "version": "[8.0.10, )"
           },
           "Microsoft.EntityFrameworkCore.Design": {
             "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
             "suppressParent": "All",
             "target": "Package",
-            "version": "[8.0.9, )"
+            "version": "[8.0.10, )"
           },
           "Microsoft.EntityFrameworkCore.SqlServer": {
             "target": "Package",
-            "version": "[8.0.9, )"
+            "version": "[8.0.10, )"
           },
           "Swashbuckle.AspNetCore": {
             "target": "Package",
@@ -4607,40 +4608,8 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.302/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1603",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "ApiFut depende de Microsoft.AspNetCore.OpenApi (>= 8.0.9), mas Microsoft.AspNetCore.OpenApi 8.0.9 não foi encontrado. A melhor correspondência aproximada de Microsoft.AspNetCore.OpenApi 8.0.10 foi resolvida.",
-      "libraryId": "Microsoft.AspNetCore.OpenApi",
-      "targetGraphs": [
-        "net8.0"
-      ]
-    },
-    {
-      "code": "NU1603",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "ApiFut depende de Microsoft.EntityFrameworkCore.Design (>= 8.0.9), mas Microsoft.EntityFrameworkCore.Design 8.0.9 não foi encontrado. A melhor correspondência aproximada de Microsoft.EntityFrameworkCore.Design 8.0.10 foi resolvida.",
-      "libraryId": "Microsoft.EntityFrameworkCore.Design",
-      "targetGraphs": [
-        "net8.0"
-      ]
-    },
-    {
-      "code": "NU1603",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "ApiFut depende de Microsoft.EntityFrameworkCore.SqlServer (>= 8.0.9), mas Microsoft.EntityFrameworkCore.SqlServer 8.0.9 não foi encontrado. A melhor correspondência aproximada de Microsoft.EntityFrameworkCore.SqlServer 8.0.10 foi resolvida.",
-      "libraryId": "Microsoft.EntityFrameworkCore.SqlServer",
-      "targetGraphs": [
-        "net8.0"
-      ]
-    }
-  ]
+  }
 }

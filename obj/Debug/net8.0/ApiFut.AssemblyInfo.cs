@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ApiFut")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+18c561b3892195283647d013fc6e0ecd5e5554fd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8134d630aca9e2dd4e5b058be7ed67f204ec683d")]
 [assembly: System.Reflection.AssemblyProductAttribute("ApiFut")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ApiFut")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
